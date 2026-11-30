@@ -4,24 +4,17 @@ import Layout from "../layouts/Layout.astro";
 import { getCollection } from "astro:content";
 
 // ── Update this block at the start of every month ──────────────────────
+// Source: Sandhu, Singh & Kaur (PAU FASC Bathinda), "Embracing kitchen gardening: Home vegetable production during winter season", Indian Horticulture, Sept–Oct 2025.
 const month = {
-  name: "November",
+  name: "December",
   region: "Sow or plant now in the North Indian plains",
   vegetables: [
-    "Peas (early November)",
-    "Onion nursery (by mid-November)",
-    "Potato (by mid-November)",
-    "Radish (every 15–20 days)",
-    "Beetroot",
-    "Carrot (European types)",
-    "Lettuce nursery (by mid-November)",
+    "Radish (mooli, every 15–20 days)",
+    "Onion (nursery seedlings, from mid-December)",
+    "Lettuce (nursery seedlings, until mid-December)",
+    "Late cauliflower (nursery seedlings)",
   ],
-  flowers: [
-    "Calendula (nursery seedlings)",
-    "Petunia (nursery seedlings)",
-    "Pansy (nursery seedlings)",
-    "Snapdragon (nursery seedlings)",
-  ],
+  flowers: [],
 };
 // ───────────────────────────────────────────────────────────────────────
 
@@ -190,12 +183,15 @@ const siteSchema = {
           {month.vegetables.map((v) => <li class="flex gap-2"><span class="text-marigold">•</span>{v}</li>)}
         </ul>
       </div>
-      <div>
-        <h3 class="font-head text-lg font-semibold text-paper">Flowers</h3>
-        <ul class="mt-3 space-y-1.5">
-          {month.flowers.map((f) => <li class="flex gap-2"><span class="text-marigold">•</span>{f}</li>)}
-        </ul>
-      </div>
+      {/* Some months have no flowers to list, so hide the column instead of showing an empty heading. */}
+      {month.flowers.length > 0 && (
+        <div>
+          <h3 class="font-head text-lg font-semibold text-paper">Flowers</h3>
+          <ul class="mt-3 space-y-1.5">
+            {month.flowers.map((f) => <li class="flex gap-2"><span class="text-marigold">•</span>{f}</li>)}
+          </ul>
+        </div>
+      )}
     </div>
   </section>
 
