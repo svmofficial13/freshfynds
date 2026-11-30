@@ -28,11 +28,7 @@ I watered far too heavily at sowing. On 12 November the containers were soupy mu
 
 *One of the new dhaniya bags on 12 November: soupy mud. I'd done it again.*
 
-After that I changed one thing: no water until the surface was just dry, and then only a sprinkle.
-
-## Day 13 (21 November)
-
-The seedlings were coming up through dried, cracked clods.
+After that I changed one thing: no water until the surface was just dry, and then only a sprinkle. By 21 November (day 13), seedlings were pushing up through the dried, cracked clods.
 
 ## Day 20 (28 November)
 
@@ -40,7 +36,7 @@ The seedlings were coming up through dried, cracked clods.
 
 ![The second new dhaniya bag on day 20, with many seedlings spread across dry, cracked soil](/images/gardening/dhaniya-new-seed-second-bag-day-20.jpg)
 
-*The other new dhaniya bag on 28 November. Dozens of seedlings, where the old seed gave me a handful.*
+*The other new dhaniya bag on 28 November.*
 
 **Palak: fewer than last time.** About 12–15 seedlings in the thermocol box and about 8 in the pink pot. That's fewer than the old seed gave me in the first palak box. The pink pot has the hardest crust.
 
@@ -54,7 +50,7 @@ The seedlings were coming up through dried, cracked clods.
 
 **For palak, the old seed was fine.** The old-seed box came up thicker than the new seed did.
 
-But this is not a fair test. The seed changed, but so did the bags (bigger and deeper) and the month (colder). And it's one season only. So "old seed" is my best answer for the dhaniya, not a proven one.
+But this is not a fair test. The seed changed, but so did the containers (the new dhaniya bags are bigger and deeper) and the month (colder). And it's one season only. So "old seed" is my best answer for the dhaniya, not a proven one.
 
 ## The old dhaniya bags filled out
 

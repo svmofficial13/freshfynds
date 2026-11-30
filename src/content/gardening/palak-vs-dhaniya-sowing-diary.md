@@ -81,7 +81,7 @@ My rule for this garden is to change one thing at a time, so the result actually
 - **Seed test (indoors):** *Update, 30 November:* I had planned to sprout 20 of last year's dhaniya seeds on a damp tissue, but there was no old seed left. It had all been sown. So the 8 November sowing with new seed became the comparison instead. [Here's how it turned out](/gardening/dhaniya-palak-new-seed-update/).
 - **Palak:** I'm thinning the crowded side so the remaining plants have room to grow, and eating the thinnings. *Update:* I harvested by cutting outer leaves instead of pulling plants, so no thinning yet. [More in the follow-up](/gardening/dhaniya-palak-new-seed-update/).
 
-Mid-November is past the recommended sowing time for dhaniya, so I'm not expecting a big harvest from the 8 November bags. But they should still give me a clue whether the seed or the conditions were to blame.
+Early November is past the recommended sowing time for dhaniya, so I'm not expecting a big harvest from the 8 November bags. But they should still give me a clue whether the seed or the conditions were to blame.
 
 I'll post an update in about two weeks with photos from the same angle.
 
