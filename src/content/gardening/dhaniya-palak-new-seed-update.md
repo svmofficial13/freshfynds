@@ -5,7 +5,7 @@ publishDate: 2026-11-30
 heroImage: /images/gardening/dhaniya-new-seed-bag-day-20.jpg
 heroAlt: "A new dhaniya grow bag 20 days after sowing, with dozens of coriander seedlings coming up through cracked garden soil"
 tags: ["palak", "dhaniya", "lettuce", "winter vegetables", "garden diary"]
-draft: true
+draft: false
 ---
 
 On 18 October I sowed palak and dhaniya with last year's seed, in plain garden soil. The palak came up thick in a thermocol box. The dhaniya, in two small, shallow grow bags, barely came up. By 12 November I had about 4–5 plants in one bag and 8–10 in the other.
