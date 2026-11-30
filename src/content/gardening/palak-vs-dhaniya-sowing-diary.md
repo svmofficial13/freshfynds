@@ -2,6 +2,7 @@
 title: "Same day, same soil: my palak came up thick, my dhaniya barely came up"
 description: "Palak and dhaniya, sown the same day in plain garden soil on a Punjab terrace. The palak came up thick, the dhaniya barely. My suspects and next test."
 publishDate: 2026-11-11
+updatedDate: 2026-11-30
 heroImage: /images/gardening/palak-box-24-days.jpg
 heroAlt: Thick young palak plants growing in an old thermocol box on a Punjab terrace
 tags:
@@ -76,11 +77,11 @@ But here's the interesting part: the other bag, which never had standing water, 
 
 My rule for this garden is to change one thing at a time, so the result actually proves something.
 
-- **Second sowing (8 November):** We've already sown palak and dhaniya in more grow bags, using **new seed packets** from the local market, the **same garden soil**, and the dhaniya seeds crushed just like the first time. So the main change is the seed. If the new dhaniya comes up much better, that points strongly at the old seed. It isn't a perfect test, because November is colder than October, which is why I'm also doing the test below.
-- **Seed test (indoors):** I'm putting 20 of last year's dhaniya seeds, split gently, on a damp tissue in a closed box, and counting how many sprout over two weeks. No soil, no crust, no weather. If only a few sprout, the old seed was the main problem.
-- **Palak:** I'm thinning the crowded side so the remaining plants have room to grow, and eating the thinnings.
+- **Second sowing (8 November):** We've already sown palak and dhaniya in more containers, using **new seed packets** from the local market, the **same garden soil**, and the dhaniya seeds crushed just like the first time. So the main change is the seed. If the new dhaniya comes up much better, that points strongly at the old seed. It isn't a perfect test, because November is colder than October.
+- **Seed test (indoors):** *Update, 30 November:* I had planned to sprout 20 of last year's dhaniya seeds on a damp tissue, but there was no old seed left. It had all been sown. So the 8 November sowing with new seed became the comparison instead. [Here's how it turned out](/gardening/dhaniya-palak-new-seed-update/).
+- **Palak:** I'm thinning the crowded side so the remaining plants have room to grow, and eating the thinnings. *Update:* I harvested by cutting outer leaves instead of pulling plants, so no thinning yet. [More in the follow-up](/gardening/dhaniya-palak-new-seed-update/).
 
-Mid-November is past the recommended sowing time for dhaniya, so I'm not expecting a big harvest from the 8 November bags. But together with the tissue test, they should tell me whether the seed or the conditions were to blame.
+Mid-November is past the recommended sowing time for dhaniya, so I'm not expecting a big harvest from the 8 November bags. But they should still give me a clue whether the seed or the conditions were to blame.
 
 I'll post an update in about two weeks with photos from the same angle.
 
@@ -91,4 +92,7 @@ I'll post an update in about two weeks with photos from the same angle.
 - Don't flood the soil on sowing day. Heavy soil crusts over when it dries.
 - Write everything down. Without notes, I'd have no idea which change made a difference.
 
-*Sources: Tamil Nadu Agricultural University, TNAU Agritech Portal, coriander crop guide. Sandhu, Singh and Kaur (PAU Farm Advisory Service Centre, Bathinda), "Embracing kitchen gardening: Home vegetable production during winter season", Indian Horticulture, Sept–Oct 2025.*
+## Sources
+
+- Tamil Nadu Agricultural University, TNAU Agritech Portal, coriander crop guide.
+- Sandhu, Singh and Kaur (PAU Farm Advisory Service Centre, Bathinda), "Embracing kitchen gardening: Home vegetable production during winter season", *Indian Horticulture*, Sept–Oct 2025.
