@@ -5,7 +5,7 @@ publishDate: 2026-12-05
 heroImage: /images/gardening/winter-flowers-rooftop-group-from-above.jpg
 heroAlt: "My new winter flowers on the rooftop from above, 1 December: a petunia with no flowers, a French marigold with red-and-yellow flowers and a calendula with one big orange flower, in pots on a brick floor"
 tags: ["petunia", "marigold", "calendula", "winter flowers", "flowering problems", "garden diary"]
-draft: true
+draft: false
 ---
 
 Around 22 November I bought 12 flowering plants from a nursery. They were already in bloom, and they cost ₹30 each: ₹360 for the lot. I only knew two of them by name, petunia and marigold.
@@ -86,6 +86,8 @@ Punjab Agricultural University's timings fit much better:
 - **Petunia:** transplanted from the end of October to the first week of November, it comes into bloom in March and keeps flowering until June.
 - **Calendula:** blooms from December to April, with the peak in March.
 - **Winter annuals in general:** they pass their juvenile phase (a young stage when the plants grow but flower little) in December–January, and bloom profusely in February–March.
+
+The calendula and the French marigolds fit this too: PAU says calendula blooms from December, and French marigolds bloom in the winter season. It's the petunias that were flowering early when I bought them.
 
 So the petunias may simply be doing what petunias do here in December. To be honest, PAU's timings are for plants raised from seed. Nursery plants sold in flower may behave a little differently.
 
