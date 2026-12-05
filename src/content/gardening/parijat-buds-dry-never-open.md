@@ -1,6 +1,6 @@
 ---
 title: "Parijat buds drying up without opening: what I've ruled out"
-description: "My parijat (harsingar) forms buds every August, but they never open: they dry on the plant. What I've ruled out, my suspects and my pruning plan."
+description: "My parijat (harsingar) formed a few buds in late September, but they never opened: they dried on the plant. What I've ruled out and my plan."
 publishDate: 2026-12-05
 heroImage: /images/gardening/parijat-leggy-stem-clay-pot.jpg
 heroAlt: "My parijat in a 15-inch clay pot on a metal stand, with thin stems and sparse leaves against a white wall"
@@ -8,7 +8,7 @@ tags: ["parijat", "harsingar", "flowering problems", "garden diary"]
 draft: true
 ---
 
-Every year since I bought my parijat, buds start forming around August. And every year, they never open. They dry up and stay on the plant. Those dried buds are still on it now, in December.
+In the year since I bought my parijat, it hasn't flowered once. This year, in late September, it formed a few buds. They never opened: they dried up and stayed on the plant. Those dried buds are still on it now, in December.
 
 Parijat is *Nyctanthes arbor-tristis*, also called harsingar. It isn't my only plant that has made me wait for flowers: my [madhumalti](/gardening/madhumalti-not-flowering/) and my [aparajita](/gardening/aparajita-8-months-to-flower/) did too. Here is what I've ruled out, what I suspect, and what I'm doing next.
 
@@ -17,7 +17,7 @@ Parijat is *Nyctanthes arbor-tristis*, also called harsingar. It isn't my only p
 | Plant | Where | Pot | Sun | Flowering |
 |---|---|---|---|---|
 | Old parijat | Our other roof, under a shed | 15-inch clay pot | Less than the new one | Every September for a few years, then it died (I don't know why) |
-| New parijat | Bought from a nursery for ₹50, more than a year ago | 15-inch clay pot | 8–10 hours of direct sun | Buds every August that never open |
+| New parijat | Bought from a nursery for ₹50, more than a year ago | 15-inch clay pot | 8–10 hours of direct sun | A few buds in late September 2026 that never opened |
 
 The new one gets this care:
 
@@ -35,7 +35,7 @@ It's now tall and thin (leggy), about 5 feet, with sparse leaves.
 
 ## The problem: buds that dry instead of opening
 
-A parijat bud normally takes about a week to bloom. Mine never get there. They form, dry up and stay on the plant.
+A parijat bud normally takes about a week to bloom. Mine never got there. They formed, dried up and stayed on the plant.
 
 <!-- TODO: dried-bud close-up photo -->
 
@@ -47,7 +47,7 @@ Honestly, I don't know *why* the buds dry. Everything below is about what might 
 
 **Pot size.** The old one flowered for years in the same size pot: 15 inches.
 
-**Season.** The buds come in August, which is on time. Harsingar blooms from August to December.
+**Season.** The buds came in late September, inside the normal season. Harsingar blooms from August to December.
 
 ## The suspects, ranked
 
@@ -67,7 +67,7 @@ I can't prove any of these. This is my honest ranking.
 
 **Reality:** That's normal. The flowers open at dusk and drop by dawn.
 
-That isn't my problem, though. Mine never get as far as opening.
+That isn't my problem, though. Mine never got as far as opening.
 
 ## My plan
 
@@ -86,6 +86,6 @@ I'll update this page with:
 
 ## Sources
 
-- National Parks Board Singapore, Flora & Fauna Web, *Nyctanthes arbor-tristis*. Full sun, watering, root rot, pruning and phosphorus-rich fertiliser.
-- T.R. Shankar Raman, *The Trees of My Country* (Aleph, 2026), excerpt "The Tree of Sorrow" on RoundGlass Sustain. Buds taking about a week to bloom; flowers opening at dusk and dropping by dawn.
-- Patna Zoo (Government of Bihar), Harsingar tree page. Blooming season, August to December.
+- National Parks Board Singapore, Flora & Fauna Web, *Nyctanthes arbor-tristis*: [nparks.gov.sg](https://www.nparks.gov.sg/florafaunaweb/flora/2/2/2270). Full sun, watering, root rot, pruning and phosphorus-rich fertiliser.
+- T.R. Shankar Raman, *The Trees of My Country* (Aleph, 2026), excerpt "The Tree of Sorrow" on RoundGlass Sustain: [roundglasssustain.com](https://roundglasssustain.com/books/the-trees-of-my-country). Buds taking about a week to bloom; flowers opening at dusk and dropping by dawn.
+- Patna Zoo (Government of Bihar), Harsingar tree page: [patnazoo.bihar.gov.in](https://patnazoo.bihar.gov.in/index.php/plant/harsingar-tree). Blooming season, August to December.
