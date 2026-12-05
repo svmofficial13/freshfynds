@@ -1,5 +1,5 @@
 ---
-title: "My ₹30 petunias stopped flowering in a week: why that's likely normal"
+title: "₹30 winter flowers from the nursery: names, care, and why my petunias stopped"
 description: "I bought 12 winter flowers at ₹30 each. A week later every petunia had stopped flowering. Why that's likely normal in Punjab (PAU), and my care plan."
 publishDate: 2026-12-05
 heroImage: /images/gardening/winter-flowers-rooftop-group-from-above.jpg
