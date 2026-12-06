@@ -113,6 +113,8 @@ I'll update this page with photos from the same angles:
 - **Late December:** how healthy the plants are.
 - **March:** the main bloom, and whether the petunias come back.
 
+**More flowering problems:** see [Why isn't my plant flowering?](/gardening/plant-not-flowering/), with all my flowering guides in one place.
+
 ## Sources
 
 - Punjab Agricultural University, *Ornamental Crops* (2022): [pau.edu](https://pau.edu/content/ccil/pf/pp_flower.pdf). Petunia, calendula and winter-annual bloom timing; marigold sun and soil; French marigolds blooming in winter.
