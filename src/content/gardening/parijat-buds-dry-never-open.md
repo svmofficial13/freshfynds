@@ -1,14 +1,14 @@
 ---
-title: "Parijat buds drying up without opening: what I've ruled out"
-description: "My parijat (harsingar) formed a few buds in late September, but they never opened: they dried on the plant. What I've ruled out and my plan."
+title: "Parijat buds dried without opening: now a new batch has appeared"
+description: "My parijat's September buds dried on the plant without opening. Now a new batch has formed in December: will these open? What I've ruled out so far."
 publishDate: 2026-12-05
-heroImage: /images/gardening/parijat-leggy-stem-clay-pot.jpg
-heroAlt: "My parijat in a 15-inch clay pot on a metal stand, with thin stems and sparse leaves against a white wall"
+heroImage: /images/gardening/parijat-new-buds-december.jpg
+heroAlt: "A cluster of small green parijat buds at a branch tip, between dusty grey-green leaves, with a brick wall blurred behind"
 tags: ["parijat", "harsingar", "flowering problems", "garden diary"]
 draft: true
 ---
 
-In the year since I bought my parijat, it hasn't flowered once. This year, in late September, it formed a few buds. They never opened: they dried up and stayed on the plant. Those dried buds are still on it now, in December.
+In the year since I bought my parijat, it hasn't flowered once. This year, in late September, it formed a few buds. They never opened: they dried on the plant and have since dropped off. Now, in December, a new batch of green buds has appeared. Will these open, or dry like the September ones?
 
 Parijat is *Nyctanthes arbor-tristis*, also called harsingar. It isn't my only plant that has made me wait for flowers: my [madhumalti](/gardening/madhumalti-not-flowering/) and my [aparajita](/gardening/aparajita-8-months-to-flower/) did too. Here is what I've ruled out, what I suspect, and what I'm doing next.
 
@@ -17,7 +17,7 @@ Parijat is *Nyctanthes arbor-tristis*, also called harsingar. It isn't my only p
 | Plant | Where | Pot | Sun | Flowering |
 |---|---|---|---|---|
 | Old parijat | Our other roof, under a shed | 15-inch clay pot | Less than the new one | Every September for a few years, then it died (I don't know why) |
-| New parijat | Bought from a nursery for ₹50, more than a year ago | 15-inch clay pot | 8–10 hours of direct sun | A few buds in late September 2026 that never opened |
+| New parijat | Bought from a nursery for ₹50, more than a year ago | 15-inch clay pot | 8–10 hours of direct sun | A few buds in late September 2026 that never opened; a new batch in December 2026 |
 
 The new one gets this care:
 
@@ -29,17 +29,23 @@ The new one gets this care:
 
 It's now tall and thin (leggy), about 5 feet, with sparse leaves.
 
-![A tall, thin parijat with sparse leaves growing against a brick wall, its clay pot at the bottom of the frame](/images/gardening/parijat-tall-thin-brick-wall.jpg)
+![A tall, thin parijat with sparse leaves in a clay pot on a white metal stand, against a brick wall, with a rose on the left and a snake plant on the right](/images/gardening/parijat-whole-plant-december.jpg)
 
-*My parijat on 12 November: about 5 feet tall, thin and leggy.*
+*My parijat on 6 December: about 5 feet tall, thin and leggy, with sparse leaves.*
 
 ## The problem: buds that dry instead of opening
 
-A parijat bud normally takes about a week to bloom. Mine never got there. They formed, dried up and stayed on the plant.
-
-<!-- TODO: dried-bud close-up photo -->
+A parijat bud normally takes about a week to bloom. My September buds never got there. They formed, dried on the plant and later dropped off.
 
 Honestly, I don't know *why* the buds dry. Everything below is about what might be holding the plant back, not a proven answer.
+
+## December: new buds
+
+Now, in December, a new batch of green bud clusters has formed at the branch tips. That's still inside the August–December season the Patna Zoo page gives for parijat.
+
+Many of the leaves have a greyish film on them. It rubs off: it's dust.
+
+I don't know yet whether these buds will open or dry like the September ones. I'll update this page either way.
 
 ## Ruled out
 
@@ -47,7 +53,7 @@ Honestly, I don't know *why* the buds dry. Everything below is about what might 
 
 **Pot size.** The old one flowered for years in the same size pot: 15 inches.
 
-**Season.** The buds came in late September, inside the normal season. Harsingar blooms from August to December.
+**Season.** The first buds came in late September, inside the normal season. Harsingar blooms from August to December.
 
 ## The suspects, ranked
 
@@ -59,7 +65,7 @@ I can't prove any of these. This is my honest ranking.
 
 **3. Watering: probably fine, but I'll check.** Parijat should be watered thoroughly and then left until the soil gets quite dry, and overwatering can cause root rot. I water when the soil is dry, but I need to check it really dries out between waterings.
 
-**Not checked yet: pests.** I haven't looked for them. I'll check the dried buds for holes.
+**Pests: only partly checked.** The September buds dropped before I checked them closely, so I can't rule pests out for those. The new buds have no visible holes.
 
 ## Myth vs reality
 
@@ -67,19 +73,20 @@ I can't prove any of these. This is my honest ranking.
 
 **Reality:** That's normal. The flowers open at dusk and drop by dawn.
 
-That isn't my problem, though. Mine never got as far as opening.
+That isn't my problem, though. My September buds never got as far as opening.
 
 ## My plan
 
-- **Prune in late winter.** Many nurseries say February. To be honest, I couldn't find an official source for the timing.
+- **Prune in late winter.** Many nurseries say February. To be honest, I couldn't find an official source for the timing. I'll wait until the December buds have either opened or dried before pruning.
 - **A phosphorus-rich feed before the next season.**
 - **Water only when the soil is dry.**
-- **Check the dried buds for pests.**
+- **Keep checking the new buds for pests.**
 
 ## What I'll report back
 
 I'll update this page with:
 
+- Whether the December buds open, or dry like the September ones.
 - Photos of the pruning.
 - New growth in spring.
 - Buds, and I hope flowers, in August–October 2027.
