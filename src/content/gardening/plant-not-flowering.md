@@ -5,7 +5,7 @@ publishDate: 2026-12-06
 heroImage: /images/gardening/plant-not-flowering-hero.jpg
 heroAlt: "A petunia in a broken-rimmed clay pot on 1 December: healthy, soft green leaves, one faded flower at the edge and no open flowers"
 tags: ["flowering problems", "madhumalti", "bougainvillea", "aparajita", "parijat", "petunia"]
-draft: true
+draft: false
 ---
 
 Several of my plants have made me wait for flowers: a madhumalti, my bougainvilleas, my aparajitas, a parijat and a batch of nursery petunias. Each one has its own full guide. This page puts what I found side by side, so you can check your own plant against it.
