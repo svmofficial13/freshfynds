@@ -1,11 +1,11 @@
 ---
 title: "Parijat buds dried without opening: now a new batch has appeared"
 description: "My parijat's September buds dried on the plant without opening. Now a new batch has formed in December: will these open? What I've ruled out so far."
-publishDate: 2026-12-05
+publishDate: 2026-12-06
 heroImage: /images/gardening/parijat-new-buds-december.jpg
 heroAlt: "A cluster of small green parijat buds at a branch tip, between dusty grey-green leaves, with a brick wall blurred behind"
 tags: ["parijat", "harsingar", "flowering problems", "garden diary"]
-draft: true
+draft: false
 ---
 
 In the year since I bought my parijat, it hasn't flowered once. This year, in late September, it formed a few buds. They never opened: they dried on the plant and have since dropped off. Now, in December, a new batch of green buds has appeared. Will these open, or dry like the September ones?
