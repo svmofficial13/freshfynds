@@ -85,6 +85,8 @@ I'll update this page with photos from the same angles:
 - Any regrowth in spring.
 - The sunny-spot test, from sowing to first flower.
 
+**More flowering problems:** see [Why isn't my plant flowering?](/gardening/plant-not-flowering/), with all my flowering guides in one place.
+
 ## Sources
 
 - "Clitoria ternatea", *Tropical Forages* factsheet (CSIRO, CIAT, ILRI): [tropicalforages.info](https://tropicalforages.info/text/entities/clitoria_ternatea). Flowering time after sowing, frost, regrowth, soil, sun and pods.

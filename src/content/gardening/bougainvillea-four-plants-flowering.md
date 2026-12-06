@@ -102,6 +102,8 @@ I'll update this page with photos from the same angles:
 
 If the magenta and yellow catch up with the white after pruning, the old bare wood was the main problem. If the white still wins by a lot, it's the sun or the variety. Either way, I'll tell you honestly.
 
+**More flowering problems:** see [Why isn't my plant flowering?](/gardening/plant-not-flowering/), with all my flowering guides in one place.
+
 ## Sources
 
 - Meenu Kumari, Deepti Singh, Paramveer Singh and Sanjay Sahay, "Bougainvillea: An ideal ornamental plant for landscaping and pollution control", *Indian Horticulture* (ICAR), July–August 2022.

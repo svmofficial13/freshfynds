@@ -91,6 +91,8 @@ I'll update this page with:
 - New growth in spring.
 - Buds, and I hope flowers, in August–October 2027.
 
+**More flowering problems:** see [Why isn't my plant flowering?](/gardening/plant-not-flowering/), with all my flowering guides in one place.
+
 ## Sources
 
 - National Parks Board Singapore, Flora & Fauna Web, *Nyctanthes arbor-tristis*: [nparks.gov.sg](https://www.nparks.gov.sg/florafaunaweb/flora/2/2/2270). Full sun, watering, root rot, pruning and phosphorus-rich fertiliser.

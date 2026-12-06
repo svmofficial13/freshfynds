@@ -71,6 +71,8 @@ February–March is one of the recommended planting times for this climber in ou
 
 I'll add photos from the same angles as these: the new growth in spring, the first buds, and, I hope, summer flowers. If it still won't flower after all this, I'll say so here too.
 
+**More flowering problems:** see [Why isn't my plant flowering?](/gardening/plant-not-flowering/), with all my flowering guides in one place.
+
 ## Sources
 
 - Amarjeet Singh Batth, "Beauty packed in a bunch", *The Tribune*, 20 August 2020. Care notes for Rangoon creeper (jhumka bel), including planting time, winter care and fertiliser.
