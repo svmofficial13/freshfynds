@@ -98,6 +98,8 @@ I had planned to sprout some of last year's dhaniya seed on a damp tissue, away 
 
 In the next update I'll take the photos from the same angles, so you can compare like with like.
 
+*Update, 19 December:* [here's how everything looked on day 41](/gardening/palak-dhaniya-lettuce-day-41/).
+
 ## Sources
 
 - Tamil Nadu Agricultural University, TNAU Agritech Portal, coriander crop guide.
