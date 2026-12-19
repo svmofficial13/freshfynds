@@ -5,7 +5,7 @@ publishDate: 2026-12-19
 heroImage: /images/gardening/lettuce-cement-pot-day-41.jpg
 heroAlt: "Lettuce in a round cement pot on 19 December, a full, upright rosette of frilly green leaves in low winter sun"
 tags: ["palak", "dhaniya", "lettuce", "winter vegetables", "garden diary"]
-draft: true
+draft: false
 ---
 
 This is the third entry in my winter vegetable diary. On 18 October I sowed palak and dhaniya with last year's seed ([the first post](/gardening/palak-vs-dhaniya-sowing-diary/)). On 8 November I sowed both again with fresh seed, in the same plain garden soil, and transplanted lettuce ([the follow-up](/gardening/dhaniya-palak-new-seed-update/)).
