@@ -5,7 +5,7 @@ publishDate: 2026-12-25
 heroImage: /images/gardening/pomegranate-red-buds-december.jpg
 heroAlt: "Two closed, deep red pomegranate buds at the tip of a thin branch with small green leaves, against a pale wall"
 tags: ["pomegranate", "fruit in pots", "flowering problems", "garden diary"]
-draft: true
+draft: false
 ---
 
 I grew my pomegranate from seed. Last year it made lots of buds, and every one of them fell. One or two opened, and then those flowers dropped too. It has never given a single fruit.
